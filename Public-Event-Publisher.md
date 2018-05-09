@@ -1,20 +1,21 @@
 # Public Event Publisher User Guide
 
-## Overview: The event publisher is a managed public resource for development teams to announce upcoming events. It can be accessed with the abi or Bridgette can call it using `!events` in the discord chat
+## Overview: 
+The event publisher is a managed public resource for development teams to announce upcoming events. It can be accessed with the abi or Bridgette can call it using `!events` in the discord chat
 
 
 ## Functions: 
 
-### `addEvent` - Used by admins to add events for their teams
-     ****Inputs
-         * _team: what the team is known by: ETCDEV, GROTHENDIECK, Commonwealth, Hard Fork for upcoming forks
-         * _eventTitle: The human readable name of the event
-         * _eventUrl: string of the url to get more information
-         * _eventBlock(optional): If a block number is known Bridgette will countdown to the event
-         * _eventDate(optional): string with approximate date of when then event will occur
-### `delEvent`
-     ****Inputs
-         * _eventNumber: the event ID to delete
+### addEvent - Used by admins to add events for their teams
+#### Inputs
+   * _team: what the team is known by: ETCDEV, GROTHENDIECK, Commonwealth, Hard Fork for upcoming forks
+   * _eventTitle: The human readable name of the event
+   * _eventUrl: string of the url to get more information
+   * _eventBlock(optional): If a block number is known Bridgette will countdown to the event
+   * _eventDate(optional): string with approximate date of when then event will occur
+### delEvent - Used by admins to remove events from the log
+#### Inputs
+   * _eventNumber: the event ID to delete
 ```
 Status: ACTIVE
 Current deployment contract: 0x52Ae163459680e74a64325b954dc69f21E6778A8 
