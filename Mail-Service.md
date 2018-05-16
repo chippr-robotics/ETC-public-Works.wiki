@@ -22,13 +22,24 @@ payload: the message to send
 
 ## SENDING MAIL
   ### Simple plaintext message:
-   `!mail send addr "your message"` 
- 
+`!mail send addr "your message"` 
+     
+returns: `username`, your message has been sent!
+  
   ### Encrypted message: {disabled}
    `!mail encrypt addr "your message"` 
        
 ## CHECKING MAIL: 
-       !mail count addr : returns the number of the last message      
-       !mail fetch number addr : returns the message for the number 
-       !mail new addr : get latest message  
+
+`!mail count addr` 
+
+returns: "Account `addr` has `n` messages"
+       
+`!mail fetch number addr` 
+
+returns: message `n` || newest message if `n` is omited
+ 
+`!mail new addr` 
+
+returns: newest message    
                                            
