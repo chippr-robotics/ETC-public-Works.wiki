@@ -38,7 +38,7 @@ Bridgette will send etc to <address> at a rate of 100 tokens to 1 ETC
 
 ## Active contracts:
 
-**Production**: 0xe7B8Bf4684c1D79fab95219D81B66F05296b52d7 [Smart Contract](https://github.com/BurnsCapital/ETC-public-Works/blob/master/contracts/contracts/btoken.sol)
+**Production**: [0xe7B8Bf4684c1D79fab95219D81B66F05296b52d7](http://gastracker.io/addr/0xe7b8bf4684c1d79fab95219d81b66f05296b52d7) [Smart Contract](https://github.com/BurnsCapital/ETC-public-Works/blob/master/contracts/contracts/btoken.sol)
 
-**Staging**: 0x35aa204262546afD1502d05F3C54366527b883c5 [Smart contract](https://github.com/BurnsCapital/ETC-public-Works/blob/feature/deposit-withdraw/contracts/contracts/bottoken.sol)
+**Staging**: [0x35aa204262546afD1502d05F3C54366527b883c5](http://gastracker.io/addr/0x35aa204262546afD1502d05F3C54366527b883c5) [Smart contract](https://github.com/BurnsCapital/ETC-public-Works/blob/feature/deposit-withdraw/contracts/contracts/bottoken.sol)
 
